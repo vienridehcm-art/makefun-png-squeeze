@@ -1,0 +1,19 @@
+NOTICE
+
+png-squeeze (this entry, MIT, see LICENSE) was written from scratch in the
+agent session that built it. Its PNG approach follows the contest kit's
+own published, MIT-licensed codec and screen, with the additions named in
+main.ts's header:
+
+- make.fun's png-squeeze-01 kit (MIT, Copyright (c) 2026 make.fun):
+  program/scorer/checker/png.mjs (chunk writer, CRC-32, IHDR, decoder),
+  program/generator/subject/png.mjs (the five PNG filters, Paeth
+  predictor, signed-sum heuristic) and program/generator/subject/scale.mjs
+  (the form/choice screen: palette by count and by luminance, grey /
+  grey+alpha / RGB / RGBA, tRNS key, fixed / minimum-sum /
+  fewest-distinct-pairs / brute-force filter choices, zlib screening).
+
+No other upstream code is used. In particular, no code was taken from any
+other entrant's entry, and no public PNG optimizer (oxipng, ECT, zopflipng,
+pingo) or its code is vendored or called: the deflate work here is Node's
+built-in zlib only.
